@@ -7,7 +7,7 @@ public:
             for(int j  = 0; j < accounts[i].size(); j++){
                 sum += accounts[i][j];
             }
-            // if(sum > maxwealth){
+            // if(sum > maxwealth){A
             //     maxwealth = sum;
               maxwealth = max(maxwealth,sum);
         }
